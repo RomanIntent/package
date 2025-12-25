@@ -1,0 +1,25 @@
+{
+  "name": "make-crud",
+  "description": "crud maker for laravel",
+  "type": "library",
+  "license": "Apache-2.0",
+  "autoload": {
+    "psr-4": {
+      "IS\\CrudMaker\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "IS\\CrudMaker\\CrudMakerServiceProvider"
+      ]
+    }
+  },
+  "authors": [
+    {
+      "name": "Roman"
+    }
+  ],
+  "minimum-stability": "beta",
+  "require": {}
+}
